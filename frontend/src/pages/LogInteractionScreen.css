@@ -1,0 +1,47 @@
+﻿.log-interaction-screen {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+}
+
+.interaction-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+  align-items: start;
+}
+
+.form-panel {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+}
+
+.chat-panel {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  position: sticky;
+  top: 24px;
+  height: calc(100vh - 140px);
+  min-height: 600px;
+}
+
+@media (max-width: 1024px) {
+  .interaction-layout {
+    grid-template-columns: 1fr;
+  }
+  .chat-panel {
+    position: static;
+    height: auto;
+    min-height: 500px;
+  }
+}
